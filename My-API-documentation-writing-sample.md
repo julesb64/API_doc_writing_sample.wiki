@@ -18,6 +18,15 @@ ACME API supports the following authentication types:
 ## Requests and Responses
 
 ## Functionality
+With this API, you can....
+* Check the balance on a credit card
+* Check transactions
+* Create charges
+* View disputes
+
+### Balance
+
+
 
 
  
