@@ -15,9 +15,13 @@ Go to stripe.com/authentication to get the API key
 ### Types of supported authentication with an example for each type
 Stripe API supports the following authentication types:
 
+## Error codes
+200 OK
+400 Bad Request
+
 ## Requests and Responses
 
-## Functionality
+### Functionality
 With this API, you can....
 * Check the balance on a credit card
 * Check transactions
@@ -29,7 +33,7 @@ Use the Balance request to find out the available amount on the credit card.
 
 `GET `operation is available for this request
 
-Endpoint - `{{baseUrl}}/v1/balance`
+Endpoint for this operation is: `{{baseUrl}}/v1/balance`
 
 
 ### Responses
@@ -76,6 +80,7 @@ Response Code: `200 OK`
 }`
 
 ### Parameters
-|Parameter|Value|Description
-|expand[0]|<string>|Specifies which fields in the response should be expanded|
-|expand[1]|<string>|Specifies which fields in the response should be expanded|
+|Parameter|Value|Description|
+|---------|-----|-----------|
+|expand[0]|string|Specifies which fields in the response should be expanded|
+|expand[1]|string|Specifies which fields in the response should be expanded|
