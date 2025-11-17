@@ -1,19 +1,19 @@
 This is a writing sample of API documentation.
 
-# Sample ACME API documentation
+# Sample Stripe API documentation
 
 ## Introduction
-..> What is ACME
+..> What is Stripe
 
-## Connect to the ACME API
-1. Connect to the base URL https://api.acme.com.
+## Connect to the Stripe API
+1. Connect to the base URL https://api.stripe.com.
 2. Register for an account on acme.com to get full access.
 
-## Authenticate requests to the ACME API
-The ACME API uses API Keys to authenticate requests.
-Go to acme.com/authentication to get the API key
+## Authenticate requests to the Stripe API
+The Stripe API uses API Keys to authenticate requests.
+Go to stripe.com/authentication to get the API key
 ### Types of supported authentication with an example for each type
-ACME API supports the following authentication types:
+Stripe API supports the following authentication types:
 
 ## Requests and Responses
 
