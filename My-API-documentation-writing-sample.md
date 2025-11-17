@@ -32,5 +32,50 @@ Use the Balance request to find out the available amount on the credit card.
 Endpoint - `{{baseUrl}}/v1/balance`
 
 
+### Responses
 
- 
+Responses returns standard code.
+
+Response Code: `200 OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "gbp"
+            }
+        ],
+        "pending": [
+            {
+                "amount": 0,
+                "currency": "gbp"
+            }
+        ]
+    }
+}`
+
+### Parameters
+|Parameter|Value|Description
+|expand[0]|<string>|Specifies which fields in the response should be expanded|
+|expand[1]|<string>|Specifies which fields in the response should be expanded|
